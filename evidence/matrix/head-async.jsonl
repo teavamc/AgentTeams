@@ -1,0 +1,9 @@
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 1, "delays": [6, 1], "elapsed": 7.0234, "request_timeouts": [], "committed": ["one", "two"], "pending": [], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 1, "delays": [6, 6], "elapsed": 10.0067, "request_timeouts": [], "committed": ["one"], "pending": ["two"], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 1, "delays": [6, 9], "elapsed": 10.0348, "request_timeouts": [], "committed": ["one"], "pending": ["two"], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 2, "delays": [6, 1], "elapsed": 7.0295, "request_timeouts": [], "committed": ["one", "two"], "pending": [], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 2, "delays": [6, 6], "elapsed": 10.0233, "request_timeouts": [], "committed": ["one"], "pending": ["two"], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 2, "delays": [6, 9], "elapsed": 10.017, "request_timeouts": [], "committed": ["one"], "pending": ["two"], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 3, "delays": [6, 1], "elapsed": 7.0218, "request_timeouts": [], "committed": ["one", "two"], "pending": [], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 3, "delays": [6, 6], "elapsed": 10.0125, "request_timeouts": [], "committed": ["one"], "pending": ["two"], "after_resume": ["one", "two"]}
+{"rev": "737196bd02d4613955fcd070bdb1e27d9251fcad", "mode": "async", "trial": 3, "delays": [6, 9], "elapsed": 10.0057, "request_timeouts": [], "committed": ["one"], "pending": ["two"], "after_resume": ["one", "two"]}
