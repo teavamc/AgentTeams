@@ -1,0 +1,53 @@
+{
+  "baseline": {
+    "passed": 477,
+    "failure": 5
+  },
+  "head": {
+    "passed": 482
+  },
+  "changes": [
+    {
+      "case": [
+        "plugins.tests.teamharness.test_pause_gate",
+        "test_accept_task_result_rechecks_cancellation[conflict]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.test_pause_gate",
+        "test_accept_task_result_rechecks_cancellation[last]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.test_pause_gate",
+        "test_accept_task_result_rechecks_cancellation[loop]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.test_pause_gate",
+        "test_accept_task_result_rechecks_cancellation[snapshot]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.test_pause_gate",
+        "test_accept_task_result_rechecks_cancellation[split]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

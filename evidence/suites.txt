@@ -1,0 +1,16 @@
+plugins/tests/teamharness/test_pause_gate.py
+plugins/tests/teamharness/test_task_meta_commit.py
+plugins/tests/teamharness/mcp/test_main_task_plan.py
+plugins/tests/teamharness/mcp/test_completion_gate.py
+plugins/tests/teamharness/mcp/test_continuation.py
+plugins/tests/teamharness/test_pull_project.py
+plugins/tests/teamharness/test_protocol_guard.py
+plugins/tests/teamharness/test_task_hierarchy.py
+plugins/tests/teamharness/test_signal_emission.py
+plugins/tests/teamharness/test_transition_validation.py
+plugins/tests/teamharness/mcp/test_review_context.py
+plugins/tests/teamharness/mcp/test_start_project.py
+plugins/tests/teamharness/mcp/test_delegate_redelegation.py
+plugins/tests/teamharness/mcp/test_filesync_remote_guard.py
+plugins/tests/teamharness/mcp/test_plan_task_identity.py
+plugins/tests/teamharness/test_loop_budget.py
