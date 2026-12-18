@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "passed": 169
+  },
+  "head": {
+    "passed": 173
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_history",
+        "test_round_short_timeouts_do_not_strand_alternate_rooms[2]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_history",
+        "test_round_short_timeouts_do_not_strand_alternate_rooms[3]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_history",
+        "test_round_short_timeouts_do_not_strand_alternate_rooms[4]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_history",
+        "test_round_short_timeouts_do_not_strand_alternate_rooms[6]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

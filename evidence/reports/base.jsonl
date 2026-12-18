@@ -1,0 +1,6 @@
+{"scenario": "same", "retry_text": " Report A\n", "attempts": 1, "accepted": 1, "reused": 1, "total_sends": 1, "retry_syncs": 2, "first_message": "Report A", "file": "Report A", "metadata_unchanged": false, "error": null}
+{"scenario": "changed", "retry_text": "Report B", "attempts": 1, "accepted": 1, "reused": 1, "total_sends": 1, "retry_syncs": 2, "first_message": "Report A", "file": "Report B", "metadata_unchanged": false, "error": null}
+{"scenario": "missing-same", "retry_text": " Report A\n", "attempts": 1, "accepted": 1, "reused": 1, "total_sends": 1, "retry_syncs": 2, "first_message": "Report A", "file": "Report A", "metadata_unchanged": false, "error": null}
+{"scenario": "missing-changed", "retry_text": "Report B", "attempts": 1, "accepted": 1, "reused": 1, "total_sends": 1, "retry_syncs": 2, "first_message": "Report A", "file": "Report B", "metadata_unchanged": false, "error": null}
+{"scenario": "legacy", "retry_text": "Report B", "attempts": 1, "accepted": 1, "reused": 1, "total_sends": 1, "retry_syncs": 2, "first_message": "Report A", "file": "Report B", "metadata_unchanged": false, "error": null}
+{"scenario": "repeated", "retry_text": "Report B", "attempts": 10, "accepted": 10, "reused": 10, "total_sends": 1, "retry_syncs": 20, "first_message": "Report A", "file": "Report B", "metadata_unchanged": false, "error": null}

@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "passed": 170,
+    "failure": 3
+  },
+  "head": {
+    "passed": 173
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_history",
+        "test_round_limits_second_fetch_and_resumes_without_consuming_the_gap"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_history",
+        "test_round_short_timeouts_do_not_strand_alternate_rooms[4]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_history",
+        "test_round_short_timeouts_do_not_strand_alternate_rooms[6]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

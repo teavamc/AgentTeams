@@ -1,0 +1,19 @@
+{"rooms": 2, "seconds_per_page": 6, "round": 1, "calls": [["0", "g0"], ["1", "g1"]], "timeouts": ["1"], "committed": [1, 0], "seconds": 10.006}
+{"rooms": 2, "seconds_per_page": 6, "round": 2, "calls": [["1", "g1"], ["0", "g0x"]], "timeouts": ["0"], "committed": [1, 1], "seconds": 10.006}
+{"rooms": 3, "seconds_per_page": 6, "round": 1, "calls": [["0", "g0"], ["1", "g1"]], "timeouts": ["1"], "committed": [1, 0, 0], "seconds": 10.004}
+{"rooms": 3, "seconds_per_page": 6, "round": 2, "calls": [["2", "g2"], ["0", "g0x"]], "timeouts": ["0"], "committed": [1, 0, 1], "seconds": 10.006}
+{"rooms": 3, "seconds_per_page": 6, "round": 3, "calls": [["1", "g1"], ["2", "g2x"]], "timeouts": ["2"], "committed": [1, 1, 1], "seconds": 10.005}
+{"rooms": 4, "seconds_per_page": 6, "round": 1, "calls": [["0", "g0"], ["1", "g1"]], "timeouts": ["1"], "committed": [1, 0, 0, 0], "seconds": 10.004}
+{"rooms": 4, "seconds_per_page": 6, "round": 2, "calls": [["2", "g2"], ["3", "g3"]], "timeouts": ["3"], "committed": [1, 0, 1, 0], "seconds": 10.006}
+{"rooms": 4, "seconds_per_page": 6, "round": 3, "calls": [["0", "g0x"], ["1", "g1"]], "timeouts": ["1"], "committed": [2, 0, 1, 0], "seconds": 10.005}
+{"rooms": 4, "seconds_per_page": 6, "round": 4, "calls": [["2", "g2x"], ["3", "g3"]], "timeouts": ["3"], "committed": [2, 0, 2, 0], "seconds": 10.007}
+{"rooms": 6, "seconds_per_page": 6, "round": 1, "calls": [["0", "g0"], ["1", "g1"]], "timeouts": ["1"], "committed": [1, 0, 0, 0, 0, 0], "seconds": 10.003}
+{"rooms": 6, "seconds_per_page": 6, "round": 2, "calls": [["2", "g2"], ["3", "g3"]], "timeouts": ["3"], "committed": [1, 0, 1, 0, 0, 0], "seconds": 10.006}
+{"rooms": 6, "seconds_per_page": 6, "round": 3, "calls": [["4", "g4"], ["5", "g5"]], "timeouts": ["5"], "committed": [1, 0, 1, 0, 1, 0], "seconds": 10.005}
+{"rooms": 6, "seconds_per_page": 6, "round": 4, "calls": [["0", "g0x"], ["1", "g1"]], "timeouts": ["1"], "committed": [2, 0, 1, 0, 1, 0], "seconds": 10.007}
+{"rooms": 6, "seconds_per_page": 6, "round": 5, "calls": [["2", "g2x"], ["3", "g3"]], "timeouts": ["3"], "committed": [2, 0, 2, 0, 1, 0], "seconds": 10.008}
+{"rooms": 6, "seconds_per_page": 6, "round": 6, "calls": [["4", "g4x"], ["5", "g5"]], "timeouts": ["5"], "committed": [2, 0, 2, 0, 2, 0], "seconds": 10.006}
+{"rooms": 4, "seconds_per_page": 1, "round": 1, "calls": [["0", "g0"], ["1", "g1"], ["2", "g2"], ["3", "g3"]], "timeouts": [], "committed": [1, 1, 1, 1], "seconds": 4.007}
+{"rooms": 4, "seconds_per_page": 1, "round": 2, "calls": [["0", "g0x"], ["1", "g1x"], ["2", "g2x"], ["3", "g3x"]], "timeouts": [], "committed": [2, 2, 2, 2], "seconds": 4.006}
+{"rooms": 4, "seconds_per_page": 1, "round": 3, "calls": [["0", "g0xx"], ["1", "g1xx"], ["2", "g2xx"], ["3", "g3xx"]], "timeouts": [], "committed": [3, 3, 3, 3], "seconds": 4.006}
+{"rooms": 4, "seconds_per_page": 1, "round": 4, "calls": [["0", "g0xxx"], ["1", "g1xxx"], ["2", "g2xxx"], ["3", "g3xxx"]], "timeouts": [], "committed": [4, 4, 4, 4], "seconds": 4.015}

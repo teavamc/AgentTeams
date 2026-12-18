@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "passed": 357
+  },
+  "head": {
+    "passed": 360
+  },
+  "changes": [
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_completion_gate",
+        "test_legacy_project_compares_the_saved_report_before_reusing_a_receipt"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_completion_gate",
+        "test_project_retry_keeps_report_bound_to_requester_receipt"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_completion_gate",
+        "test_project_retry_rejects_changed_preexisting_report"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

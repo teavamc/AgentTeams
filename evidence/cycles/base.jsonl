@@ -1,0 +1,22 @@
+{"case": "direct", "order": ["group", "build"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "direct", "order": ["build", "group"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "indirect", "order": ["group", "build", "review"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "indirect", "order": ["group", "review", "build"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "indirect", "order": ["build", "group", "review"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "indirect", "order": ["build", "review", "group"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "indirect", "order": ["review", "group", "build"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "indirect", "order": ["review", "build", "group"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "ancestor", "order": ["group", "part", "build"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "ancestor", "order": ["group", "build", "part"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "ancestor", "order": ["part", "group", "build"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "ancestor", "order": ["part", "build", "group"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "ancestor", "order": ["build", "group", "part"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "ancestor", "order": ["build", "part", "group"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": []}
+{"case": "siblings", "order": ["group", "build", "review"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": ["build"], "replan_ok": true, "unchanged": false, "replan_syncs": 1}
+{"case": "siblings", "order": ["group", "review", "build"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": ["build"], "replan_ok": true, "unchanged": false, "replan_syncs": 1}
+{"case": "siblings", "order": ["build", "group", "review"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": ["build"], "replan_ok": true, "unchanged": false, "replan_syncs": 1}
+{"case": "siblings", "order": ["build", "review", "group"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": ["build"], "replan_ok": true, "unchanged": false, "replan_syncs": 1}
+{"case": "siblings", "order": ["review", "group", "build"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": ["build"], "replan_ok": true, "unchanged": false, "replan_syncs": 1}
+{"case": "siblings", "order": ["review", "build", "group"], "ok": true, "error": null, "plan_written": true, "syncs": 1, "rooms": 1, "delegates": ["build"], "replan_ok": true, "unchanged": false, "replan_syncs": 1}
+{"case": "plain-cycle", "order": ["build", "review"], "ok": false, "error": "task dependency cycle detected: build -> review -> build", "plan_written": false, "syncs": 0, "rooms": 0, "delegates": []}
+{"case": "plain-cycle", "order": ["review", "build"], "ok": false, "error": "task dependency cycle detected: review -> build -> review", "plan_written": false, "syncs": 0, "rooms": 0, "delegates": []}

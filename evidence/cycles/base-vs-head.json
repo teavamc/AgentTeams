@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "passed": 357
+  },
+  "head": {
+    "passed": 360
+  },
+  "changes": [
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_start_project",
+        "test_automatic_start_rejects_a_leaf_waiting_on_its_parent[False]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_start_project",
+        "test_automatic_start_rejects_a_leaf_waiting_on_its_parent[True]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_start_project",
+        "test_valid_sibling_dependencies_survive_a_rejected_replan"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}
