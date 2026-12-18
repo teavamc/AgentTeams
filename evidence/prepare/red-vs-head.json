@@ -1,0 +1,61 @@
+{
+  "baseline": {
+    "passed": 260,
+    "failure": 6
+  },
+  "head": {
+    "passed": 266
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_input_reads_share_round_budget[fallback-expected4]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_input_reads_share_round_budget[fast-expected0]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_input_reads_share_round_budget[late-expected2]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_input_reads_share_round_budget[no_retry-expected5]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_input_reads_share_round_budget[retry-expected3]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_input_reads_share_round_budget[slow-expected1]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

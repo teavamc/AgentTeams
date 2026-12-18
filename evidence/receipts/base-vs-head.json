@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "passed": 260
+  },
+  "head": {
+    "passed": 261
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_state",
+        "test_slow_read_receipts_do_not_hold_up_new_inbox_commits"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

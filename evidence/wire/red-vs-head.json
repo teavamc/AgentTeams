@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "passed": 262,
+    "failure": 3
+  },
+  "head": {
+    "passed": 265
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_native_sync_fits_controller_limit_without_early_cursor[12-\\u4e2d-False]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_native_sync_fits_controller_limit_without_early_cursor[12-\\u4e2d-True]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_native_sync_fits_controller_limit_without_early_cursor[6-\\u4e2d-False]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

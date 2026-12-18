@@ -1,0 +1,12 @@
+{"backlog": 0, "attempt": 1, "recovered": false, "pending": ["live"], "return_ms": 9.77, "drain_ms": 9.78, "puts": 0, "undelivered": {"received": 1}}
+{"backlog": 0, "attempt": 2, "recovered": false, "pending": ["live"], "return_ms": 0.49, "drain_ms": 0.5, "puts": 0, "undelivered": {"received": 1}}
+{"backlog": 0, "attempt": 3, "recovered": true, "pending": ["live"], "return_ms": 0.6, "drain_ms": 0.6, "puts": 0, "undelivered": {"received": 1}}
+{"backlog": 0, "attempt": 4, "recovered": true, "pending": ["live"], "return_ms": 0.4, "drain_ms": 0.4, "puts": 0, "undelivered": {"received": 1}}
+{"backlog": 10, "attempt": 1, "recovered": false, "pending": ["live"], "return_ms": 52.73, "drain_ms": 1005.49, "puts": 10, "undelivered": {"read": 10, "received": 1}}
+{"backlog": 10, "attempt": 2, "recovered": false, "pending": ["live"], "return_ms": 50.94, "drain_ms": 1003.42, "puts": 10, "undelivered": {"read": 10, "received": 1}}
+{"backlog": 10, "attempt": 3, "recovered": true, "pending": ["live"], "return_ms": 11.75, "drain_ms": 11.76, "puts": 10, "undelivered": {"received": 1}}
+{"backlog": 10, "attempt": 4, "recovered": true, "pending": ["live"], "return_ms": 0.47, "drain_ms": 0.47, "puts": 0, "undelivered": {"received": 1}}
+{"backlog": 50, "attempt": 1, "recovered": false, "pending": ["live"], "return_ms": 50.86, "drain_ms": 5010.81, "puts": 50, "undelivered": {"read": 50, "received": 1}}
+{"backlog": 50, "attempt": 2, "recovered": false, "pending": ["live"], "return_ms": 51.09, "drain_ms": 5010.75, "puts": 50, "undelivered": {"read": 50, "received": 1}}
+{"backlog": 50, "attempt": 3, "recovered": true, "pending": ["live"], "return_ms": 53.67, "drain_ms": 58.11, "puts": 50, "undelivered": {"received": 1}}
+{"backlog": 50, "attempt": 4, "recovered": true, "pending": ["live"], "return_ms": 0.88, "drain_ms": 0.88, "puts": 0, "undelivered": {"received": 1}}

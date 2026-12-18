@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "passed": 260
+  },
+  "head": {
+    "passed": 265
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_failed_ingest_is_never_split_after_a_transport_error"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_native_sync_fits_controller_limit_without_early_cursor[12-\\u4e2d-False]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_native_sync_fits_controller_limit_without_early_cursor[12-\\u4e2d-True]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_native_sync_fits_controller_limit_without_early_cursor[6-\\u4e2d-False]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_sync",
+        "test_native_sync_fits_controller_limit_without_early_cursor[6-a-False]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}
