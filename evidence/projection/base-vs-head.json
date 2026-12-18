@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "passed": 357
+  },
+  "head": {
+    "passed": 361
+  },
+  "changes": [
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completed_main_retries_project_sync_without_resending[cold]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completed_main_retries_project_sync_without_resending[io]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completed_main_retries_project_sync_without_resending[persistent]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completed_main_retries_project_sync_without_resending[sync]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

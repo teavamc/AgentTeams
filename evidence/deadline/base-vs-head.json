@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "passed": 173
+  },
+  "head": {
+    "passed": 177
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_uses_one_fresh_dispatch_snapshot_after_timeout[deadline]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_uses_one_fresh_dispatch_snapshot_after_timeout[replacement]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_uses_one_fresh_dispatch_snapshot_after_timeout[success]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_raw_history_uses_one_fresh_dispatch_snapshot_after_timeout[unavailable]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

@@ -1,0 +1,68 @@
+{
+  "baseline": {
+    "passed": 357
+  },
+  "head": {
+    "passed": 364
+  },
+  "changes": [
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completion_rechecks_the_child_that_supplies_the_artifact[cancel]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completion_rechecks_the_child_that_supplies_the_artifact[missing]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completion_rechecks_the_child_that_supplies_the_artifact[progress]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completion_rechecks_the_child_that_supplies_the_artifact[reparent]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completion_rechecks_the_child_that_supplies_the_artifact[report-path]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completion_rechecks_the_child_that_supplies_the_artifact[resubmit]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_completion_rechecks_the_child_that_supplies_the_artifact[rework]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

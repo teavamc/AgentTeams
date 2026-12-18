@@ -1,0 +1,18 @@
+{"binding": "raw", "scenario": "timeout", "trial": 1, "poll_s": 16.0069, "refresh_start_s": [10.0034, 13.0062], "commits": 1, "pending": ["live"]}
+{"binding": "raw", "scenario": "timeout", "trial": 2, "poll_s": 16.0056, "refresh_start_s": [10.0015, 13.0052], "commits": 1, "pending": ["live"]}
+{"binding": "raw", "scenario": "timeout", "trial": 3, "poll_s": 16.0053, "refresh_start_s": [10.0019, 13.0047], "commits": 1, "pending": ["live"]}
+{"binding": "raw", "scenario": "instant", "trial": 1, "poll_s": 10.0038, "refresh_start_s": [10.001, 10.0036], "commits": 1, "pending": ["live"]}
+{"binding": "raw", "scenario": "instant", "trial": 2, "poll_s": 10.0037, "refresh_start_s": [10.0009, 10.0033], "commits": 1, "pending": ["live"]}
+{"binding": "raw", "scenario": "instant", "trial": 3, "poll_s": 10.0033, "refresh_start_s": [10.0012, 10.0032], "commits": 1, "pending": ["live"]}
+{"binding": "raw", "scenario": "success", "trial": 1, "poll_s": 10.0267, "refresh_start_s": [7.0266], "commits": 2, "pending": ["live"]}
+{"binding": "raw", "scenario": "success", "trial": 2, "poll_s": 10.0269, "refresh_start_s": [7.0265], "commits": 2, "pending": ["live"]}
+{"binding": "raw", "scenario": "success", "trial": 3, "poll_s": 10.0227, "refresh_start_s": [7.0226], "commits": 2, "pending": ["live"]}
+{"binding": "nio", "scenario": "timeout", "trial": 1, "poll_s": 16.0233, "refresh_start_s": [10.02, 13.0208], "commits": 1, "pending": ["live"]}
+{"binding": "nio", "scenario": "timeout", "trial": 2, "poll_s": 16.022, "refresh_start_s": [10.019, 13.0196], "commits": 1, "pending": ["live"]}
+{"binding": "nio", "scenario": "timeout", "trial": 3, "poll_s": 16.0221, "refresh_start_s": [10.0211, 13.0214], "commits": 1, "pending": ["live"]}
+{"binding": "nio", "scenario": "instant", "trial": 1, "poll_s": 10.019, "refresh_start_s": [10.0178, 10.0182], "commits": 1, "pending": ["live"]}
+{"binding": "nio", "scenario": "instant", "trial": 2, "poll_s": 10.0219, "refresh_start_s": [10.0186, 10.0192], "commits": 1, "pending": ["live"]}
+{"binding": "nio", "scenario": "instant", "trial": 3, "poll_s": 10.0226, "refresh_start_s": [10.0177, 10.0193], "commits": 1, "pending": ["live"]}
+{"binding": "nio", "scenario": "success", "trial": 1, "poll_s": 10.0213, "refresh_start_s": [7.0187], "commits": 2, "pending": ["live"]}
+{"binding": "nio", "scenario": "success", "trial": 2, "poll_s": 10.0174, "refresh_start_s": [7.015], "commits": 2, "pending": ["live"]}
+{"binding": "nio", "scenario": "success", "trial": 3, "poll_s": 10.019, "refresh_start_s": [7.0166], "commits": 2, "pending": ["live"]}
