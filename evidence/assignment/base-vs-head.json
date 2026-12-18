@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "passed": 357
+  },
+  "head": {
+    "passed": 361
+  },
+  "changes": [
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_assignment_retry_requires_a_durable_child_before_skipping[child]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_assignment_retry_requires_a_durable_child_before_skipping[none]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_assignment_retry_requires_a_durable_child_before_skipping[parent]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_assignment_retry_requires_a_durable_child_before_skipping[persistent]"
+      ],
+      "before": "absent",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

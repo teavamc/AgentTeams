@@ -1,0 +1,45 @@
+{
+  "baseline": {
+    "passed": 357,
+    "failure": 4
+  },
+  "head": {
+    "passed": 361
+  },
+  "changes": [
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_main_report_matches_the_winning_completion[cancelled]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_main_report_matches_the_winning_completion[healthy]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_main_report_matches_the_winning_completion[interrupted]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "plugins.tests.teamharness.mcp.test_main_task_plan",
+        "test_main_report_matches_the_winning_completion[race]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}

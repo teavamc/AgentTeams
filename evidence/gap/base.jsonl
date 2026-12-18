@@ -1,0 +1,20 @@
+{"mode": "filtered", "window": "limited", "markers": 0, "blocked": 0, "initial_cursor": "new", "anchor": "$before", "gaps": ["gap"], "fetches": ["gap"], "live": [], "offered": ["$missed", "$before"]}
+{"mode": "malformed", "window": "limited", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "encrypted", "window": "limited", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "both", "window": "limited", "markers": 2, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "mixed", "window": "limited", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": "$live", "gaps": ["gap"], "fetches": ["gap"], "live": ["$live"], "offered": ["$missed", "$before"]}
+{"mode": "filtered", "window": "reconnect", "markers": 0, "blocked": 0, "initial_cursor": "new", "anchor": "$before", "gaps": ["gap"], "fetches": ["gap"], "live": [], "offered": ["$missed", "$before"]}
+{"mode": "malformed", "window": "reconnect", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "encrypted", "window": "reconnect", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "both", "window": "reconnect", "markers": 2, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "mixed", "window": "reconnect", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": "$live", "gaps": ["gap"], "fetches": ["gap"], "live": ["$live"], "offered": ["$missed", "$before"]}
+{"mode": "filtered", "window": "incremental", "markers": 0, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "malformed", "window": "incremental", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "encrypted", "window": "incremental", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "both", "window": "incremental", "markers": 2, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "mixed", "window": "incremental", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": "$live", "gaps": [], "fetches": [], "live": ["$live"], "offered": []}
+{"mode": "filtered", "window": "missing-token", "markers": 0, "blocked": 5, "initial_cursor": "held", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "malformed", "window": "missing-token", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "encrypted", "window": "missing-token", "markers": 1, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "both", "window": "missing-token", "markers": 2, "blocked": 0, "initial_cursor": "new", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}
+{"mode": "mixed", "window": "missing-token", "markers": 0, "blocked": 5, "initial_cursor": "held", "anchor": null, "gaps": [], "fetches": [], "live": [], "offered": []}

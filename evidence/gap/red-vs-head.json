@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "passed": 174,
+    "failure": 3
+  },
+  "head": {
+    "passed": 177
+  },
+  "changes": [
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_quarantine_keeps_the_previous_anchor_and_required_history[limited]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_quarantine_keeps_the_previous_anchor_and_required_history[no-token]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    },
+    {
+      "case": [
+        "tests.test_worker_matrix_raw",
+        "test_quarantine_keeps_the_previous_anchor_and_required_history[reconnect]"
+      ],
+      "before": "failure",
+      "after": "passed"
+    }
+  ],
+  "needs_review": 0,
+  "shared_failures": []
+}
