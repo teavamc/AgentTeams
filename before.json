@@ -1,0 +1,75 @@
+{
+  "assigned_to": "@lead:test",
+  "spec": "Original request and acceptance criteria",
+  "status": "in_progress",
+  "task_id": "main",
+  "task_kind": "main",
+  "tasks": [
+    {
+      "assigned_to": "worker-cr",
+      "depends_on": [],
+      "parent_task_id": "main",
+      "spec": "# Original request\nOriginal request and acceptance criteria\n\n# Your assignment\nAssess",
+      "status": "completed",
+      "step_id": "analysis",
+      "task_id": "exec-def651bb53b5cb066bd8c65cf8dfc2b7",
+      "task_kind": "execution",
+      "title": "analysis"
+    },
+    {
+      "assigned_to": "worker-cr",
+      "depends_on": [
+        "exec-def651bb53b5cb066bd8c65cf8dfc2b7"
+      ],
+      "parent_task_id": "main",
+      "spec": "# Original request\nOriginal request and acceptance criteria\n\n# Your assignment\nImplement",
+      "status": "completed",
+      "step_id": "development",
+      "task_id": "exec-0bac47d53c987cb670cec6efecca9011",
+      "task_kind": "execution",
+      "title": "development"
+    },
+    {
+      "assigned_to": "worker-cr",
+      "depends_on": [
+        "exec-fbacfca57695c9d76b7c3cc28bdfaad1"
+      ],
+      "parent_task_id": "main",
+      "spec": "# Original request\nOriginal request and acceptance criteria\n\n# Your assignment\nReview build",
+      "status": "planned",
+      "step_id": "review",
+      "task_id": "exec-4e45f42f6ff7c79646adbabbb79db53d",
+      "task_kind": "execution",
+      "title": "review"
+    },
+    {
+      "assigned_to": "second-cr",
+      "depends_on": [
+        "exec-def651bb53b5cb066bd8c65cf8dfc2b7"
+      ],
+      "parent_task_id": "main",
+      "spec": "# Original request\nOriginal request and acceptance criteria\n\n# Your assignment\nDesign",
+      "status": "completed",
+      "step_id": "test_design",
+      "task_id": "exec-622364af2a293a69f8f33c15355a9e39",
+      "task_kind": "execution",
+      "title": "test_design"
+    },
+    {
+      "assigned_to": "second-cr",
+      "depends_on": [
+        "exec-0bac47d53c987cb670cec6efecca9011",
+        "exec-622364af2a293a69f8f33c15355a9e39"
+      ],
+      "parent_task_id": "main",
+      "spec": "# Original request\nOriginal request and acceptance criteria\n\n# Your assignment\nCheck build",
+      "status": "in_progress",
+      "step_id": "testing",
+      "task_id": "exec-fbacfca57695c9d76b7c3cc28bdfaad1",
+      "task_kind": "execution",
+      "title": "testing"
+    }
+  ],
+  "team_id": "alpha",
+  "title": "Original title"
+}

@@ -1,0 +1,20 @@
+{
+  "assigned_to": "second-cr",
+  "depends_on": [
+    "exec-0bac47d53c987cb670cec6efecca9011",
+    "exec-622364af2a293a69f8f33c15355a9e39"
+  ],
+  "execution": {
+    "generation": 1,
+    "state": "active"
+  },
+  "main_task_id": "main",
+  "parent_task_id": "main",
+  "spec": "# Original request\nOriginal request and acceptance criteria\n\n# Your assignment\nCheck build",
+  "status": "in_progress",
+  "step_id": "testing",
+  "task_id": "exec-fbacfca57695c9d76b7c3cc28bdfaad1",
+  "task_kind": "execution",
+  "team_id": "alpha",
+  "title": "testing"
+}

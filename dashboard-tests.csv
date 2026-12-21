@@ -1,0 +1,33 @@
+commit,file,test,result
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,retries only the selected attempt and refreshes the main graph,failed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,distinguishes a pending projection from an assigned replacement,failed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,prevents duplicate requests and keeps a conflict visible,failed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,clears consent when selecting another node,failed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 0,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 1,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 2,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 3,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 4,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 5,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 6,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 7,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 8,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 9,passed
+7fd7e7f40a78b4201b63650455a9d9802673d93e,task-execution-retry.test.tsx,does not offer unsafe retries 10,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,retries only the selected attempt and refreshes the main graph,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,distinguishes a pending projection from an assigned replacement,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,prevents duplicate requests and keeps a conflict visible,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,clears consent when selecting another node,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 0,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 1,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 2,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 3,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 4,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 5,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 6,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 7,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 8,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 9,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,task-execution-retry.test.tsx,does not offer unsafe retries 10,passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,route.test.ts,"forwards the team, original body and pending receipt",passed
+82e3f4cdb1df167c40d8bbf0a074be1fd5296660,route.test.ts,requires management access and an explicit team,passed
