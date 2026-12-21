@@ -1,0 +1,14 @@
+test,7fd7e7f,475c79f
+loads once on demand and separates the previous exit from the current limit,failed,passed
+does not infer OOM from exit 137 or use the response time as a usage sample,failed,passed
+"ignores absent, legacy or ambiguous records 0",failed,passed
+"ignores absent, legacy or ambiguous records 1",failed,passed
+"ignores absent, legacy or ambiguous records 2",failed,passed
+"ignores absent, legacy or ambiguous records 3",failed,passed
+discards a pending response on reassignment,failed,passed
+offers a retry without exposing upstream errors,failed,passed
+hides diagnostics for unassigned tasks and scoped users,passed,passed
+forwards only supported query parameters and disables caching,passed,passed
+forwards an exact Worker identity without allowing arbitrary container names,failed,passed
+denies scoped sessions before contacting the Controller,passed,passed
+validates log resource paths and preserves the time filter,passed,passed

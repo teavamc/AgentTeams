@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "matchedWorker": "dev",
+      "kind": "worker",
+      "name": "dev",
+      "model": "demo",
+      "availability": "available",
+      "metrics": {
+        "state": "running",
+        "startedAt": "2023-11-14T22:13:30Z",
+        "restartCount": 0,
+        "oomKilled": false,
+        "exitCode": 0,
+        "cpuPercent": null,
+        "memoryUsageBytes": null,
+        "memoryLimitBytes": 8589934592,
+        "sampledAt": null
+      }
+    }
+  ],
+  "limit": 1,
+  "mode": "incluster",
+  "page": 1,
+  "sampledAt": "2026-12-21T07:43:39.738451799Z",
+  "total": 1,
+  "totalPages": 1
+}

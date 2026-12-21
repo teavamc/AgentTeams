@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "kind": "component",
+      "name": "controller",
+      "availability": "unsupported",
+      "reason": "Container metrics and logs require an embedded Docker data source",
+      "metrics": null
+    }
+  ],
+  "limit": 1,
+  "mode": "incluster",
+  "page": 1,
+  "sampledAt": "2026-12-21T07:42:56.384195566Z",
+  "total": 3,
+  "totalPages": 3
+}

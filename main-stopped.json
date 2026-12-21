@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "matchedWorker": "dev",
+      "kind": "worker",
+      "name": "dev",
+      "model": "demo",
+      "availability": "available",
+      "metrics": {
+        "lastExit": {
+          "reason": "OOMKilled",
+          "exitCode": 137,
+          "finishedAt": "2023-11-14T22:13:20Z"
+        },
+        "state": "terminated",
+        "startedAt": null,
+        "restartCount": 0,
+        "oomKilled": true,
+        "exitCode": 137,
+        "cpuPercent": null,
+        "memoryUsageBytes": null,
+        "memoryLimitBytes": 2147483648,
+        "sampledAt": null
+      }
+    }
+  ],
+  "limit": 1,
+  "mode": "incluster",
+  "page": 1,
+  "sampledAt": "2026-12-21T07:43:39.338507085Z",
+  "total": 1,
+  "totalPages": 1
+}
